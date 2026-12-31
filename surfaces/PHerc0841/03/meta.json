@@ -1,0 +1,52 @@
+{
+  "type": "seg",
+  "format": "tifxyz",
+  "uuid": "03",
+  "scale": [
+    0.03125,
+    0.03125
+  ],
+  "bbox": [
+    [
+      11424.6396484375,
+      8664.0361328125,
+      4293.11083984375
+    ],
+    [
+      18861.4140625,
+      16005.8193359375,
+      12141.36328125
+    ]
+  ],
+  "area_vx2": 79901696.0,
+  "area_cm2": 4.613850724976641,
+  "source": "sheetwalk",
+  "level": 2,
+  "voxels": "full scan",
+  "grid_um": 9.612,
+  "scroll": "PHerc0841",
+  "scan": "PHerc0841/volumes/20260319124803-2.403um-0.2m-77keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "surface_prediction": "PHerc0841/representations/predictions/surfaces/20260319124803-surface-20260413222639-surface-m7-L2-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "seed": [
+    15553.5,
+    12097.5,
+    8129.5
+  ],
+  "walk": {
+    "area_cm2": 4.61,
+    "confirmed": 0.942,
+    "on_prediction": 0.93,
+    "stretch_1_50_99": [
+      0.872,
+      1.002,
+      1.31
+    ],
+    "met_itself_cm2": 0.01,
+    "along_scan": 0.8342857142857143
+  },
+  "side": [
+    0.18,
+    0.782
+  ],
+  "license": "CC BY-NC 4.0, derived from the Vesuvius Challenge open data"
+}
